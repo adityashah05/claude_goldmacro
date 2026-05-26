@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+yfinance>=0.2.65
+pandas==2.2.3
+numpy==1.26.4
+pydantic==2.9.2
+python-dotenv==1.0.1
+requests==2.32.3
+# Heavy deps for GeopoliticsAgent (FinBERT). ~2GB. Install via setup.sh
+# or comment out if you don't need news sentiment scoring.
+transformers>=4.45
+torch>=2.0
+# TradingView live signals
+tradingview-ta>=3.3
